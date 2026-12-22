@@ -1,0 +1,157 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   ROCKY — BRAND DESIGN SYSTEM
+========================================= */
+
+@theme inline {
+  /* Typography */
+  --font-sans: var(--font-rocky-body);
+  --font-heading: var(--font-rocky-heading);
+
+  /* Brand Colours */
+  --color-brand: #103b28;
+  --color-brand-dark: #08281a;
+  --color-gold: #b08a45;
+  --color-gold-dark: #8c692f;
+  --color-cream: #f8f6ef;
+  --color-sage: #8faf8f;
+  --color-sage-light: #e7ede1;
+  --color-charcoal: #333333;
+  --color-white: #ffffff;
+  --color-black: #000000;
+}
+
+/* =========================================
+   ROOT & GLOBAL STYLES
+========================================= */
+
+:root {
+  --background: #f8f6ef;
+  --foreground: #333333;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-rocky-body), Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-rocky-heading), Georgia, serif;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+p {
+  line-height: 1.75;
+}
+
+/* =========================================
+   BUTTONS & FORM ELEMENTS
+========================================= */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================================
+   FOCUS & ACCESSIBILITY
+========================================= */
+
+:focus-visible {
+  outline: 2px solid #b08a45;
+  outline-offset: 4px;
+}
+
+::selection {
+  background-color: #103b28;
+  color: #ffffff;
+}
+
+/* =========================================
+   IMAGES
+========================================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================================
+   CUSTOM SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f6ef;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8faf8f;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #103b28;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
