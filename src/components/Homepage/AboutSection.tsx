@@ -44,7 +44,7 @@ export default function AboutSection() {
             <div className="relative h-full w-full overflow-hidden rounded-t-[999px] rounded-b-lg">
               <Image
                 src="/images/rocky-care.png"
-                alt="Rocky attendant caring for a resting dog"
+                alt="Illustrative image of a resting dog in a warm home setting"
                 fill
                 sizes="(max-width: 1023px) 90vw, 40vw"
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -88,7 +88,7 @@ export default function AboutSection() {
           >
             <Image
               src="/images/rocky-hero-v2.png"
-              alt="Happy dog enjoying gentle companionship at Rocky"
+              alt="Illustrative image of a happy dog enjoying gentle companionship"
               fill
               sizes="210px"
               className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
@@ -109,7 +109,7 @@ export default function AboutSection() {
             className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-dark"
           >
             <Sparkles size={14} strokeWidth={1.8} className="text-gold" />
-            <span>Our Philosophy</span>
+            <span>Comfort-First Pet Care</span>
           </motion.div>
 
           <motion.h2
@@ -123,8 +123,8 @@ export default function AboutSection() {
               sm:text-4xl lg:text-[46px]
             "
           >
-            Care That Feels{" "}
-            <span className="font-medium italic text-gold-dark">Like Home.</span>
+            A Familiar Feeling,{" "}
+            <span className="font-medium italic text-gold-dark">Even Away From Home.</span>
           </motion.h2>
 
           <motion.div
@@ -135,15 +135,14 @@ export default function AboutSection() {
             className="mt-5 space-y-4 text-[14.5px] leading-[1.85] text-charcoal/80 sm:text-[15.5px]"
           >
             <p>
-              Rocky was created for pet parents who want something warmer than a
-              kennel and calmer than a busy clinic. Every stay and grooming
-              session is paced around your dog&apos;s comfort, familiar routines,
-              and gentle companionship.
+              Rocky was created for Chennai pet parents who want care that feels
+              personal. Before a boarding stay or grooming appointment, the
+              details that make your dog an individual deserve to be understood.
             </p>
             <p>
-              From unhurried garden strolls to quiet afternoon naps, we look
-              after every guest with the patience and affection they know at
-              home.
+              From familiar routines to a gentler pace, our approach to dog
+              boarding and pet grooming begins with comfort, clear conversation
+              and thoughtful attention.
             </p>
           </motion.div>
 

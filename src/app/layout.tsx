@@ -24,11 +24,11 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: {
-    default: "Rocky | Dog Boarding & Grooming in Chennai",
+    default: "Rocky | Dog Boarding & Pet Grooming in Chennai",
     template: "%s | Rocky Pets",
   },
   description:
-    "Discover Rocky, a home away from home for your furry friend. Thoughtful dog boarding and gentle pet grooming in Chennai.",
+    "Thoughtful dog boarding and pet grooming in Chennai, shaped around your dog's comfort, familiar routines and individual care needs.",
   keywords: [
     "Rocky Pets",
     "Dog Boarding in Chennai",
@@ -36,7 +36,15 @@ export const metadata: Metadata = {
     "Dog Grooming Chennai",
     "Pet Grooming Chennai",
     "Dog Care Chennai",
+    "Home-Style Dog Boarding Chennai",
+    "Pet Care Chennai",
   ],
+  openGraph: {
+    type: "website",
+    title: "Rocky | Dog Boarding & Pet Grooming in Chennai",
+    description:
+      "Thoughtful dog boarding and pet grooming in Chennai, shaped around your dog's comfort, familiar routines and individual care needs.",
+  },
 };
 
 export default function RootLayout({

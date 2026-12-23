@@ -8,9 +8,9 @@ import { ArrowRight, Check, Sun } from "lucide-react";
 const easeOutExpo = [0.22, 1, 0.36, 1] as const;
 
 const points = [
-  "Comfortable indoor suites with natural light and soft bedding",
-  "Meals served to your dog's exact home schedule",
-  "Supervised courtyard play matched by temperament and size",
+  "A pre-stay conversation about routines, preferences and care needs",
+  "A comfort-led approach to rest, activity and familiar daily details",
+  "Shorter and longer-stay enquiries, subject to confirmed availability",
 ];
 
 export default function BoardingSection() {
@@ -45,7 +45,7 @@ export default function BoardingSection() {
           >
             <Image
               src="/images/rocky-hero.png"
-              alt="Dogs enjoying a peaceful boarding stay at Rocky"
+              alt="Several dogs relaxing together in a peaceful garden setting"
               fill
               sizes="(max-width: 1023px) 92vw, 48vw"
               className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
@@ -83,15 +83,17 @@ export default function BoardingSection() {
           </p>
 
           <h2 className="mt-2.5 font-heading text-3xl font-bold leading-[1.08] tracking-[-0.03em] text-brand sm:text-4xl lg:text-[44px]">
-            Their Little Home{" "}
+            Calm, Home-Style Dog Boarding{" "}
             <span className="mt-1 block font-medium italic text-gold-dark">
-              While You&apos;re Away.
+              in Chennai.
             </span>
           </h2>
 
           <p className="mt-5 text-[14.5px] leading-[1.8] text-charcoal/80 sm:text-[15.5px]">
-            Whether it&apos;s a weekend getaway or an extended trip, your dog
-            settles into a calm, homelike rhythm—never crowded, never rushed.
+            Whether you are planning a weekend away or a longer trip, Rocky
+            begins by understanding the routine and comfort cues that matter
+            to your dog. Availability and individual requirements are confirmed
+            during the booking conversation.
           </p>
 
           <ul className="mt-6 space-y-3">

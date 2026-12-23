@@ -6,80 +6,60 @@ import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
-  Dog,
   Heart,
   House,
   PawPrint,
   Scissors,
   Sparkles,
-  Waves,
 } from "lucide-react";
 
 const easeOutExpo = [0.22, 1, 0.36, 1] as const;
 
 const bestInServices = [
   {
-    label: "Pet Servicing",
-    tagline: "Daily wellness & hygiene",
-    href: "/services/pet-servicing",
-    icon: PawPrint,
-  },
-  {
     label: "Pet Boarding",
-    tagline: "Cosy, cage-free suites",
+    tagline: "Comfort shaped around familiar routines",
     href: "/services/pet-boarding",
     icon: House,
   },
   {
     label: "Pet Grooming",
-    tagline: "Gentle spa & coat care",
+    tagline: "Gentle grooming and thoughtful coat care",
     href: "/services/pet-grooming",
     icon: Scissors,
-  },
-  {
-    label: "Pet Training",
-    tagline: "Positive daily guidance",
-    href: "/services/pet-training",
-    icon: Dog,
-  },
-  {
-    label: "Pet Swimming",
-    tagline: "Guided pool fitness",
-    href: "/services/pet-swimming",
-    icon: Waves,
   },
 ];
 
 const relyReasons = [
   {
-    title: "We love dogs",
+    title: "Understanding first",
     description:
-      "Every guest is treated like family, with patient companionship and genuine warmth.",
+      "Good care starts with learning about your dog's habits, preferences and comfort cues.",
   },
   {
-    title: "Peace of mind",
+    title: "A comfort-led approach",
     description:
-      "Calm daily routines, attentive supervision, and regular updates while you're away.",
+      "Boarding and grooming are approached with patience, familiarity and a gentler pace.",
   },
   {
-    title: "Convenience",
+    title: "Clear conversations",
     description:
-      "Flexible drop-off and pick-up windows with simple, stress-free booking.",
+      "Questions are welcome before an enquiry, so you can understand the next step clearly.",
   },
   {
-    title: "Transparency",
+    title: "Individual context",
     description:
-      "Open communication and honest care—your dog's wellbeing always comes first.",
+      "Age, breed, temperament and routine all help create a more considered care plan.",
   },
   {
-    title: "Personalized care",
+    title: "Personalised attention",
     description:
-      "Each stay and groom is paced around your dog's temperament, diet, and habits.",
+      "Every dog is different, and the information you share helps guide the conversation.",
   },
   {
-    title: "Dedicated team",
+    title: "A local Chennai focus",
     description:
-      "Trained caretakers and gentle groomers working together for a relaxed stay.",
+      "Rocky brings dog boarding and pet grooming together for pet parents across Chennai.",
   },
 ];
 
@@ -107,7 +87,7 @@ export default function ServicesSection() {
 
       <div className="mx-auto max-w-[1340px] px-6 sm:px-10 lg:px-12">
         {/* =========================================
-            PART 1 — WE ARE BEST IN:
+            PART 1 — CONFIRMED SERVICES
         ========================================= */}
 
         <motion.div
@@ -123,18 +103,18 @@ export default function ServicesSection() {
           </span>
 
           <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-brand sm:text-4xl lg:text-[46px]">
-            We are{" "}
-            <span className="font-medium italic text-gold-dark">best in:</span>
+            Thoughtful Care for{" "}
+            <span className="font-medium italic text-gold-dark">Every Need.</span>
           </h2>
 
           <p className="mt-3 max-w-xl text-[14.5px] leading-relaxed text-charcoal/75 sm:text-[15px]">
-            Thoughtful care across every stage of your dog&apos;s day—from
-            restful boarding suites to gentle grooming and supervised play.
+            From a comfortable stay to a considered grooming appointment,
+            Rocky&apos;s two core services begin with your dog&apos;s individual needs.
           </p>
         </motion.div>
 
-        {/* FULL-WIDTH 5-CARD SERVICE ROW */}
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:mt-12 lg:grid-cols-5 lg:gap-5">
+        {/* CONFIRMED SERVICE CARDS */}
+        <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-12 lg:gap-5">
           {bestInServices.map(({ label, tagline, href, icon: Icon }, idx) => (
             <motion.div
               key={href}
@@ -196,7 +176,7 @@ export default function ServicesSection() {
         </div>
 
         {/* =========================================
-            PART 2 — WHY RELY ON US? (BALANCED 2-COLUMN BENTO)
+            PART 2 — CARE PHILOSOPHY
         ========================================= */}
 
         <div className="mt-16 grid items-center gap-10 sm:mt-20 lg:mt-24 lg:grid-cols-[0.88fr_1.12fr] lg:gap-12">
@@ -213,22 +193,20 @@ export default function ServicesSection() {
             </span>
 
             <h3 className="mt-2.5 font-heading text-3xl font-bold leading-[1.1] tracking-[-0.03em] text-brand sm:text-4xl lg:text-[42px]">
-              Why{" "}
-              <span className="font-medium italic text-gold-dark">
-                rely on us?
-              </span>
+              Built Around What{" "}
+              <span className="font-medium italic text-gold-dark">Matters to Pets.</span>
             </h3>
 
             <p className="mt-4 max-w-md text-[14.5px] leading-[1.8] text-charcoal/75 sm:text-[15px]">
-              Designed for pet parents who value calm spaces, consistent
-              routines, and people who genuinely know their dogs.
+              Good pet care is rarely one-size-fits-all. Rocky begins with the
+              details that help each dog feel more familiar, comfortable and understood.
             </p>
 
             {/* FEATURED GARDEN PHOTO CARD */}
             <div className="group relative mt-7 h-[250px] w-full overflow-hidden rounded-[28px] border border-brand/10 bg-sage-light shadow-[0_22px_55px_rgba(16,59,40,0.12)] sm:h-[290px]">
               <Image
                 src="/images/rocky-garden-v2.png"
-                alt="Dogs enjoying supervised garden play at Rocky"
+                alt="Dogs enjoying a relaxed afternoon in a leafy garden"
                 fill
                 sizes="(max-width: 1023px) 92vw, 38vw"
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
@@ -239,13 +217,13 @@ export default function ServicesSection() {
               />
               <div className="absolute bottom-4 left-4 flex items-center gap-2.5 rounded-full border border-white/50 bg-white/90 px-4 py-2 text-xs font-semibold text-brand shadow-sm backdrop-blur-md">
                 <Heart size={14} className="text-gold-dark" />
-                <span>Trusted by Chennai Pet Parents</span>
+                <span>Care Begins with Understanding</span>
               </div>
             </div>
 
             <div className="mt-7">
               <Link
-                href="/services"
+                href="/contact"
                 className="
                   group inline-flex items-center gap-3 rounded-full
                   bg-brand px-7 py-3.5 text-[13px] font-semibold text-white
@@ -255,7 +233,7 @@ export default function ServicesSection() {
                   sm:px-8 sm:py-4 sm:text-sm
                 "
               >
-                <span>Explore All Services</span>
+                <span>Discuss Your Dog&apos;s Needs</span>
                 <span className="grid size-6 place-items-center rounded-full bg-gold text-white transition-transform duration-300 group-hover:translate-x-0.5">
                   <ArrowRight size={13} strokeWidth={2.2} />
                 </span>

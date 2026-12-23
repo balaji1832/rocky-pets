@@ -14,14 +14,11 @@ import {
   ArrowRight,
   ArrowUpRight,
   ChevronDown,
-  Dog,
   House,
   MapPin,
   Menu,
-  PawPrint,
   Scissors,
   Sparkles,
-  Waves,
   X,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -40,33 +37,15 @@ const navLinks = [
 const services = [
   {
     label: "Pet Boarding",
-    description: "Home-style suites & attentive 24/7 care",
+    description: "Home-style stays shaped around familiar routines",
     href: "/services/pet-boarding",
     icon: House,
   },
   {
     label: "Pet Grooming",
-    description: "Gentle spa baths, trims & coat styling",
+    description: "Gentle grooming and thoughtful coat care",
     href: "/services/pet-grooming",
     icon: Scissors,
-  },
-  {
-    label: "Pet Servicing",
-    description: "Everyday wellness, hygiene & check-ins",
-    href: "/services/pet-servicing",
-    icon: PawPrint,
-  },
-  {
-    label: "Pet Training",
-    description: "Positive, confidence-building guidance",
-    href: "/services/pet-training",
-    icon: Dog,
-  },
-  {
-    label: "Pet Swimming",
-    description: "Guided hydro-play & safe pool sessions",
-    href: "/services/pet-swimming",
-    icon: Waves,
   },
 ];
 
@@ -438,7 +417,7 @@ export default function Header() {
 
                     <div className="mt-2 border-t border-brand/[0.08] pt-2">
                       <Link
-                        href="/services"
+                        href="/#services"
                         onClick={closeMenus}
                         className="
                           group/all flex items-center justify-between
@@ -447,7 +426,7 @@ export default function Header() {
                           transition-colors hover:bg-sage-light/70
                         "
                       >
-                        <span>Explore All Services</span>
+                        <span>View Boarding &amp; Grooming</span>
                         <ArrowRight
                           size={15}
                           className="
@@ -750,7 +729,7 @@ export default function Header() {
                       )}
 
                       <Link
-                        href="/services"
+                        href="/#services"
                         onClick={closeMenus}
                         className="
                           flex items-center justify-between rounded-xl
@@ -758,7 +737,7 @@ export default function Header() {
                           hover:bg-white
                         "
                       >
-                        Explore All Services
+                        View Boarding &amp; Grooming
                         <ArrowRight size={15} className="text-gold-dark" />
                       </Link>
                     </div>

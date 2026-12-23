@@ -109,20 +109,17 @@ export default function ContactSection() {
               <div className="max-w-xl">
                 <div className="inline-flex items-center gap-2 rounded-full border border-gold/35 bg-white/90 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-dark shadow-xs">
                   <Sparkles size={12} className="text-gold" />
-                  <span>Plan Their Next Stay</span>
+                  <span>Ready When You Are</span>
                 </div>
 
                 <h2 className="mt-4 font-heading text-2xl font-bold leading-tight tracking-[-0.03em] text-brand sm:text-3xl lg:text-4xl">
-                  Give your dog a calm,{" "}
-                  <span className="font-medium italic text-gold-dark">
-                    home-style sanctuary.
-                  </span>
+                  Planning Their{" "}
+                  <span className="font-medium italic text-gold-dark">Next Stay?</span>
                 </h2>
 
                 <p className="mt-3 text-[14px] leading-relaxed text-charcoal/75 sm:text-[15px]">
-                  Whether it&apos;s an overnight stay or a gentle grooming
-                  session, our team in Chennai is ready to welcome your furry
-                  friend.
+                  Tell us about your dog, your preferred dates and whether you
+                  need boarding or grooming. We&apos;ll help you understand the next step.
                 </p>
               </div>
 
@@ -138,14 +135,14 @@ export default function ContactSection() {
                     sm:px-8 sm:py-4 sm:text-sm
                   "
                 >
-                  <span>Book a Stay</span>
+                  <span>Request a Booking</span>
                   <span className="grid size-6 place-items-center rounded-full bg-gold text-white transition-transform duration-300 group-hover:translate-x-0.5">
                     <ArrowRight size={13} strokeWidth={2.2} />
                   </span>
                 </Link>
 
                 <Link
-                  href="/services"
+                  href="/#services"
                   className="
                     group inline-flex items-center gap-2 rounded-full
                     border border-brand/15 bg-white/90 px-6 py-3.5
@@ -155,7 +152,7 @@ export default function ContactSection() {
                     sm:px-7 sm:py-4 sm:text-sm
                   "
                 >
-                  <span>Explore Services</span>
+                  <span>Compare Services</span>
                   <ArrowUpRight
                     size={16}
                     className="text-gold-dark transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

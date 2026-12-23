@@ -27,32 +27,32 @@ const galleryItems: Array<{
 }> = [
     {
       src: "/images/rocky-hero.png",
-      alt: "Dogs relaxing together in Rocky's sunlit garden",
+      alt: "Illustrative image of dogs relaxing together in a sunlit garden",
       caption: "Unhurried garden mornings",
       category: "Garden",
       featured: true,
     },
     {
       src: "/images/rocky-grooming.png",
-      alt: "Freshly groomed poodle looking calm and happy",
+      alt: "Illustrative image of a freshly groomed poodle",
       caption: "Fresh-from-the-bath smiles",
       category: "Grooming",
     },
     {
       src: "/images/rocky-care.png",
-      alt: "Caretaker sitting calmly with a resting dog",
+      alt: "Illustrative image of a calm companionship moment with a dog",
       caption: "Gentle one-on-one care",
       category: "Boarding",
     },
     {
       src: "/images/rocky-garden-v2.png",
-      alt: "Golden retriever smiling outdoors with caretaker",
-      caption: "Supervised outdoor play",
+      alt: "Illustrative image of a golden retriever enjoying a garden",
+      caption: "Sunlit garden time",
       category: "Garden",
     },
     {
       src: "/images/rocky-grooming-v2.png",
-      alt: "Calm coat brushing session in Rocky's studio",
+      alt: "Illustrative image of a calm coat-brushing session",
       caption: "Quiet studio grooming",
       category: "Grooming",
     },
@@ -119,17 +119,17 @@ export default function GallerySection() {
           >
             <div className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">
               <Sparkles size={13} className="text-gold" />
-              <span>Gallery Peek</span>
+              <span>A Visual Introduction to Rocky</span>
             </div>
 
             <h2 className="mt-2 font-heading text-3xl font-bold tracking-[-0.03em] text-brand sm:text-4xl lg:text-[46px]">
-              The Rocky{" "}
-              <span className="font-medium italic text-gold-dark">Diaries.</span>
+              Life at Rocky.{" "}
+              <span className="font-medium italic text-gold-dark">Comfort in Every Frame.</span>
             </h2>
 
             <p className="mt-2.5 max-w-md text-[14.5px] leading-relaxed text-charcoal/75">
-              A peek into playtime, cosy naps, and fresh-from-the-bath smiles
-              captured across our days in Chennai.
+              Explore the feeling behind Rocky&apos;s dog boarding and pet grooming
+              approach through a warm, illustrative visual collection.
             </p>
           </motion.div>
 
@@ -278,11 +278,10 @@ export default function GallerySection() {
             </span>
             <div>
               <div className="font-heading text-lg font-bold text-brand">
-                Want to see more happy moments?
+                Explore the Rocky Gallery
               </div>
               <p className="text-[13px] text-charcoal/70">
-                Browse our full collection of boarding suites, grooming looks,
-                and garden play.
+                Preview the mood of comfortable stays, grooming and playful moments.
               </p>
             </div>
           </div>
@@ -298,7 +297,7 @@ export default function GallerySection() {
               sm:text-sm
             "
           >
-            <span>View Full Gallery</span>
+            <span>Explore Our Gallery</span>
             <span className="grid size-6 place-items-center rounded-full bg-gold text-white transition-transform duration-300 group-hover:translate-x-0.5">
               <ArrowRight size={13} strokeWidth={2.2} />
             </span>

@@ -22,10 +22,7 @@ const exploreLinks = [
 const serviceLinks = [
   { label: "Pet Boarding", href: "/services/pet-boarding" },
   { label: "Pet Grooming", href: "/services/pet-grooming" },
-  { label: "Pet Servicing", href: "/services/pet-servicing" },
-  { label: "Pet Training", href: "/services/pet-training" },
-  { label: "Pet Swimming", href: "/services/pet-swimming" },
-  { label: "All Services", href: "/services" },
+  { label: "Compare Services", href: "/#services" },
 ];
 
 export default function Footer() {
@@ -65,7 +62,7 @@ export default function Footer() {
             >
               <Image
                 src="/icons/logo-transparent.png"
-                alt="Rocky Pet Resort"
+                alt="Rocky Dog Boarding and Grooming Chennai"
                 width={120}
                 height={74}
                 className="h-11 w-auto object-contain"
@@ -77,8 +74,8 @@ export default function Footer() {
             </h3>
 
             <p className="mt-3 max-w-sm text-[13.5px] leading-[1.8] text-white/70">
-              Boutique dog boarding and gentle grooming in Chennai, thoughtfully
-              created around comfort, calm routines, and attentive care.
+              Thoughtful dog boarding and gentle pet grooming in Chennai,
+              shaped around comfort, familiar routines and individual needs.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-2.5">
@@ -88,7 +85,7 @@ export default function Footer() {
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.06] px-3.5 py-1.5 text-[11px] font-medium text-white/85">
                 <PawPrint size={13} className="text-sage" />
-                Cage-Free Comfort
+                Boarding &amp; Grooming
               </span>
             </div>
           </div>
@@ -140,8 +137,8 @@ export default function Footer() {
                 Visit &amp; Enquiries
               </h4>
               <p className="mt-3 text-[13px] leading-relaxed text-white/70">
-                Have questions about boarding suites, grooming, or trial visits?
-                Reach out to schedule a tour.
+                Tell us about your dog, the care you need and your preferred
+                dates. We&apos;ll help you take the next step.
               </p>
             </div>
 
@@ -157,7 +154,7 @@ export default function Footer() {
               >
                 <span className="inline-flex items-center gap-2">
                   <CalendarCheck size={15} />
-                  Schedule a Visit
+                  Send an Enquiry
                 </span>
                 <ArrowRight
                   size={15}
@@ -174,9 +171,9 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-7 text-xs text-white/55 sm:flex-row">
           <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-            <span>© 2026 Rocky Pet Resort</span>
+            <span>&copy; 2026 Rocky Pets</span>
             <span aria-hidden="true" className="text-white/25">
-              •
+              &bull;
             </span>
             <span className="inline-flex items-center gap-1.5">
               Crafted with <Heart size={12} className="text-gold" /> in Chennai

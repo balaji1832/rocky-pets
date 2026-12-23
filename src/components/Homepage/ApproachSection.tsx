@@ -10,27 +10,27 @@ const easeOutExpo = [0.22, 1, 0.36, 1] as const;
 const values = [
   {
     Icon: Heart,
-    title: "Attentive Care",
-    copy: "Every dog's feeding, play, and rest preferences are noted so they feel understood from hour one.",
-    badge: "Tailored daily routines",
+    title: "Familiar Details",
+    copy: "Share the routines, habits and preferences that help your dog feel more settled and understood.",
+    badge: "The details that matter",
   },
   {
     Icon: Sparkles,
-    title: "Spotless Spaces",
-    copy: "Fresh bedding, ventilated lounges, and pet-safe hygiene routines keep every corner comfortable and clean.",
-    badge: "Fresh & pet-safe lounges",
+    title: "Comfort-Led Thinking",
+    copy: "Our approach to boarding and grooming begins with comfort, patience and a pace suited to the dog.",
+    badge: "Comfort comes first",
   },
   {
     Icon: Sun,
-    title: "Balanced Days",
-    copy: "Gentle outdoor time, unhurried walks, and quiet afternoon rest keep energy calm and tails wagging.",
-    badge: "Play, strolls & rest",
+    title: "Individual Context",
+    copy: "Age, breed, temperament and previous experiences all add useful context to a care conversation.",
+    badge: "Every dog is different",
   },
   {
     Icon: MessageCircle,
-    title: "Warm Updates",
-    copy: "Thoughtful photo and message check-ins give pet parents peace of mind throughout the stay.",
-    badge: "Daily photo check-ins",
+    title: "Clear Conversations",
+    copy: "Ask questions, share concerns and tell us what your dog needs before making a booking enquiry.",
+    badge: "Begin with a conversation",
   },
 ];
 
@@ -86,11 +86,11 @@ export default function ApproachSection() {
             transition={{ duration: 0.65, ease: easeOutExpo }}
           >
             <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-dark/80">
-              The Rocky Approach
+              How We Care for Every Guest
             </p>
             <h2 className="mt-2 font-heading text-3xl font-bold leading-[1.08] tracking-[-0.03em] text-brand-dark sm:text-4xl lg:text-[46px]">
-              Because They&apos;re{" "}
-              <span className="font-medium italic text-brand">Family.</span>
+              Thoughtful Questions. Familiar Details.{" "}
+              <span className="font-medium italic text-brand">More Personal Care.</span>
             </h2>
           </motion.div>
 
@@ -190,7 +190,7 @@ export default function ApproachSection() {
           >
             <Image
               src="/images/rocky-garden-v2.png"
-              alt="Cared-for golden retriever smiling in Rocky's garden"
+              alt="A cheerful golden retriever relaxing in a leafy garden"
               fill
               sizes="(max-width: 1023px) 88vw, 38vw"
               className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"

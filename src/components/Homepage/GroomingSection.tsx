@@ -11,12 +11,12 @@ const groomingRituals = [
   {
     title: "Bath & Blow-Dry",
     description:
-      "Warm rinse, gentle coat cleanse, and calm towel & air drying.",
+      "Ask about bathing and drying options suited to your dog's coat and comfort.",
   },
   {
     title: "Full Coat Styling",
     description:
-      "De-shedding, sanitary trims, nail care, and ear cleaning.",
+      "Discuss brushing, trimming and coat-care needs before choosing an appointment.",
   },
 ];
 
@@ -41,20 +41,20 @@ export default function GroomingSection() {
           className="mx-auto max-w-[580px] lg:mx-0"
         >
           <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">
-            Pet Grooming Studio
+            Gentle Pet Grooming in Chennai
           </p>
 
           <h2 className="mt-2.5 font-heading text-3xl font-bold leading-[1.08] tracking-[-0.03em] text-brand sm:text-4xl lg:text-[44px]">
-            Fresh Looks.{" "}
+            Healthy Coats.{" "}
             <span className="font-medium italic text-gold-dark">
-              Happy Tails.
+              Comfortable Dogs.
             </span>
           </h2>
 
           <p className="mt-5 text-[14.5px] leading-[1.8] text-charcoal/80 sm:text-[15.5px]">
-            Grooming at Rocky is an unhurried, soothing ritual. We take time to
-            help shy pups relax, using gentle coat-friendly products and patient
-            hands.
+            Every coat and temperament is different. Tell us about your dog,
+            the grooming support you are looking for and any sensitivities we
+            should understand before confirming an appointment.
           </p>
 
           {/* 2-CARD MINI GRID */}
@@ -90,7 +90,7 @@ export default function GroomingSection() {
                 sm:px-8 sm:py-4 sm:text-sm
               "
             >
-              <span>Book a Grooming Session</span>
+              <span>Enquire About Grooming</span>
               <ArrowRight
                 size={15}
                 className="transition-transform duration-300 group-hover:translate-x-1"
@@ -119,7 +119,7 @@ export default function GroomingSection() {
             <div className="relative h-full w-full overflow-hidden rounded-t-[999px] rounded-b-lg">
               <Image
                 src="/images/rocky-grooming.png"
-                alt="Freshly groomed poodle at Rocky Pet Grooming Studio"
+                alt="A freshly groomed poodle sitting calmly indoors"
                 fill
                 sizes="(max-width: 1023px) 88vw, 38vw"
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"

@@ -29,46 +29,46 @@ import { useEffect, useState, type MouseEvent } from "react";
 const heroSlides = [
   {
     src: "/images/rocky-hero-v2.png",
-    alt: "Happy dogs enjoying a comfortable boarding stay at Rocky Pets",
-    badge: "Boutique Boarding",
-    caption: "Calm, home-style suites",
+    alt: "Happy dogs relaxing together in a warm home-style setting",
+    badge: "Dog Boarding",
+    caption: "Comfort-led stay enquiries",
     icon: House,
   },
   {
     src: "/images/rocky-grooming-v2.png",
-    alt: "Gentle dog grooming and coat care at Rocky Pets",
+    alt: "A calm dog after gentle grooming and coat care",
     badge: "Gentle Grooming",
-    caption: "Unhurried spa & coat care",
+    caption: "Thoughtful coat-care enquiries",
     icon: Scissors,
   },
   {
     src: "/images/rocky-garden-v2.png",
-    alt: "Dogs playing happily in the garden at Rocky Pets",
-    badge: "Garden Play",
-    caption: "Supervised outdoor joy",
+    alt: "Dogs enjoying time in a leafy garden",
+    badge: "Everyday Joy",
+    caption: "Space to move and explore",
     icon: Trees,
   },
 ];
 
 const carePillars = [
   {
-    title: "Home-Style Suites",
+    title: "Dog Boarding",
     description:
-      "Quiet, comfortable spaces designed around your dog's daily routine, rest, and familiarity.",
+      "Begin with your preferred dates, your dog's routine and the details that help them feel familiar.",
     icon: House,
     href: "/services/pet-boarding",
   },
   {
     title: "Gentle Grooming",
     description:
-      "Patient, low-stress baths, brushing, and coat styling tailored to sensitive skin and coats.",
+      "Discuss coat type, temperament and sensitivities before choosing the right grooming appointment.",
     icon: Scissors,
     href: "/services/pet-grooming",
   },
   {
     title: "Attentive Care",
     description:
-      "Dedicated supervision, regular updates, and genuine affection from people who know your pet.",
+      "A thoughtful approach shaped by the routine, preferences and care details you share with us.",
     icon: ShieldCheck,
     href: "/about",
   },
@@ -233,7 +233,7 @@ export default function HeroSection() {
               transition={{ duration: 0.65, delay: 0.14, ease: easeOutExpo }}
               className="block"
             >
-              Their second home.
+              Their Second Home.
             </motion.span>
 
             <motion.span
@@ -242,7 +242,7 @@ export default function HeroSection() {
               transition={{ duration: 0.65, delay: 0.24, ease: easeOutExpo }}
               className="mt-1.5 block font-medium italic text-gold-dark"
             >
-              Your peace of mind.
+              Your Peace of Mind.
             </motion.span>
           </h1>
 
@@ -258,9 +258,9 @@ export default function HeroSection() {
               sm:mt-6 sm:text-[15px] lg:text-base
             "
           >
-            From comfortable stays to gentle grooming, Rocky is a calm,
-            thoughtful sanctuary where your furry friend feels relaxed, cared
-            for, and truly at home.
+            Thoughtful dog boarding and professional pet grooming in Chennai,
+            designed around comfort, familiar routines and the individual
+            details that help your dog feel understood.
           </motion.p>
 
           {/* INTERACTIVE CTA ROW */}
@@ -283,7 +283,7 @@ export default function HeroSection() {
                 sm:px-8 sm:py-4 sm:text-sm
               "
             >
-              <span>Book a Stay</span>
+              <span>Book Now</span>
               <span
                 className="
                   grid size-6 place-items-center rounded-full
@@ -296,7 +296,7 @@ export default function HeroSection() {
             </Link>
 
             <Link
-              href="/services"
+              href="/#services"
               className="
                 group inline-flex items-center gap-2 rounded-full
                 border border-brand/15 bg-white/85 px-6 py-3.5
@@ -306,7 +306,7 @@ export default function HeroSection() {
                 sm:px-7 sm:py-4 sm:text-sm
               "
             >
-              <span>Explore Services</span>
+              <span>Explore Our Services</span>
               <ArrowRight
                 size={16}
                 strokeWidth={1.8}
@@ -520,7 +520,7 @@ export default function HeroSection() {
               The Rocky Standard
             </span>
             <h2 className="mt-2 font-heading text-3xl font-bold tracking-[-0.03em] text-brand sm:text-4xl">
-              Crafted Around Comfort
+              What Comfort-First Care Includes
             </h2>
           </motion.div>
 
