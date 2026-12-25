@@ -9,8 +9,12 @@ import {
   CalendarCheck,
   Heart,
   MapPin,
+  MessageCircle,
   PawPrint,
+  Phone,
 } from "lucide-react";
+import { serviceList } from "@/components/Services/services";
+import { contactNumber, phoneHref, whatsappHref } from "@/lib/contact";
 
 const exploreLinks = [
   { label: "Home", href: "/" },
@@ -20,9 +24,8 @@ const exploreLinks = [
 ];
 
 const serviceLinks = [
-  { label: "Pet Boarding", href: "/services/pet-boarding" },
-  { label: "Pet Grooming", href: "/services/pet-grooming" },
-  { label: "Compare Services", href: "/#services" },
+  ...serviceList,
+  { label: "Explore All Services", href: "/#services" },
 ];
 
 export default function Footer() {
@@ -143,6 +146,14 @@ export default function Footer() {
             </div>
 
             <div className="mt-5 flex flex-col gap-2.5">
+              <a href={phoneHref} className="inline-flex items-center gap-2 py-1 text-sm text-white/90 hover:text-white">
+                <Phone size={15} className="text-gold" aria-hidden="true" />
+                {contactNumber}
+              </a>
+              <a href={whatsappHref} className="inline-flex items-center gap-2 py-1 text-sm text-white/90 hover:text-white">
+                <MessageCircle size={15} className="text-gold" aria-hidden="true" />
+                Chat on WhatsApp
+              </a>
               <Link
                 href="/contact"
                 className="

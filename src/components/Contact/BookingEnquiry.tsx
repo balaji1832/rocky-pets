@@ -4,13 +4,14 @@ import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { FormEvent, useState } from "react";
+import { serviceList } from "@/components/Services/services";
 
 const easeOut = [0.22, 1, 0.36, 1] as const;
 
 const inputClass =
   "h-11 w-full rounded-xl border border-brand/10 bg-[#f7f5ee] px-4 text-[12px] text-charcoal outline-none transition focus:border-gold focus:bg-white focus:ring-2 focus:ring-gold/15";
 
-export default function BookingEnquiry() {
+export default function BookingEnquiry({ selectedService = "" }: { selectedService?: string }) {
   const reduceMotion = useReducedMotion();
   const [submitted, setSubmitted] = useState(false);
 
@@ -42,7 +43,7 @@ export default function BookingEnquiry() {
           </h2>
           <p className="mt-8 max-w-md text-[12px] leading-[1.75] text-white/82 sm:text-[13px]">
             Share your dog&apos;s routine, service needs and preferred dates. We&apos;ll
-            guide you through availability and the next steps for boarding or grooming.
+            use those details to discuss availability and help you plan their visit.
           </p>
 
           <motion.div
@@ -91,10 +92,11 @@ export default function BookingEnquiry() {
             </label>
             <label className="space-y-2 text-[10px] font-bold text-brand">
               Service Required *
-              <select required name="service" defaultValue="" className={inputClass}>
+              <select required name="service" defaultValue={selectedService} className={inputClass}>
                 <option value="" disabled>Choose a service</option>
-                <option>Pet Boarding</option>
-                <option>Pet Grooming</option>
+                {serviceList.map(({ label }) => (
+                  <option key={label}>{label}</option>
+                ))}
                 <option>General Enquiry</option>
               </select>
             </label>

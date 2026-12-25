@@ -119,7 +119,7 @@ export default function ContactSection() {
 
                 <p className="mt-3 text-[14px] leading-relaxed text-charcoal/75 sm:text-[15px]">
                   Tell us about your dog, your preferred dates and whether you
-                  need boarding or grooming. We&apos;ll help you understand the next step.
+                  need grooming, boarding, training or swimming.
                 </p>
               </div>
 

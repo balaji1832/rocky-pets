@@ -34,14 +34,14 @@ export default function ContactHero() {
           </nav>
 
           <p className="mt-5 text-[10px] font-bold uppercase tracking-[0.18em] text-gold-dark">
-            Dog Boarding &amp; Pet Grooming Enquiries in Chennai
+            Pet Care Enquiries in Chennai
           </p>
           <h1 className="mt-4 font-heading text-[46px] font-bold leading-[1.02] tracking-[-0.045em] text-brand sm:text-[64px] lg:text-[70px]">
             Let&apos;s Plan <span className="font-medium italic text-gold-dark">Their Next Stay.</span>
           </h1>
           <p className="mt-5 max-w-2xl text-[14px] leading-[1.8] text-charcoal/72 sm:text-[16px]">
             Tell us about your dog, the care you need and your preferred dates.
-            Start an enquiry for dog boarding or pet grooming in Chennai, and
+            Enquire about grooming, boarding, training or swimming, and
             share the details that will help guide the next conversation.
           </p>
 

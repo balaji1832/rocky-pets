@@ -80,7 +80,7 @@ export default function GroomingSection() {
 
           <div className="mt-8">
             <Link
-              href="/services/pet-grooming"
+              href="/services/pet-servicing"
               className="
                 group inline-flex items-center gap-3 rounded-full
                 bg-gold px-7 py-3.5 text-[13px] font-semibold text-brand-dark
@@ -118,8 +118,8 @@ export default function GroomingSection() {
           >
             <div className="relative h-full w-full overflow-hidden rounded-t-[999px] rounded-b-lg">
               <Image
-                src="/images/rocky-grooming.png"
-                alt="A freshly groomed poodle sitting calmly indoors"
+                src="/images/rocky-home-grooming-spaniel.webp"
+                alt="A freshly groomed English cocker spaniel sitting on a cream towel in a sunlit studio"
                 fill
                 sizes="(max-width: 1023px) 88vw, 38vw"
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"

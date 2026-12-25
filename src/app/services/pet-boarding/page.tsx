@@ -1,26 +1,21 @@
-import type { Metadata } from "next";
-import ServiceDetail from "@/components/Services/ServiceDetail";
+import BoardingPage from "@/components/Services/PetBoarding/BoardingPage";
+import ServiceStructuredData from "@/components/Services/Shared/ServiceStructuredData";
+import { serviceMetadata } from "@/components/Services/Shared/serviceMetadata";
+import { services } from "@/components/Services/services";
 
-export const metadata: Metadata = {
-  title: "Pet Boarding in Chennai | Rocky",
-  description: "Calm, home-like dog boarding with attentive care in Chennai.",
-};
+const service = services.boarding;
 
-export default function PetBoardingPage() {
+export const metadata = serviceMetadata(
+  service,
+  "Dog Boarding in Chennai",
+  "Plan a comfortable stay at Rocky in Chennai. Share your dog’s routine and preferred dates to enquire about boarding availability.",
+);
+
+export default function PetBoardingRoute() {
   return (
-    <ServiceDetail
-      eyebrow="Pet boarding in Chennai"
-      title="Their Little Home"
-      accent="While You're Away."
-      description="A peaceful, home-like stay shaped around your dog's familiar meals, routines, rest and play."
-      image="/images/rocky-care.png"
-      imageAlt="A golden retriever receiving calm individual care"
-      features={[
-        "Comfortable indoor suites with natural light and soft bedding",
-        "Meals served to your dog's regular home schedule",
-        "Supervised play matched by temperament and size",
-        "Warm photo and message updates throughout the stay",
-      ]}
-    />
+    <>
+      <ServiceStructuredData service={service} />
+      <BoardingPage />
+    </>
   );
 }

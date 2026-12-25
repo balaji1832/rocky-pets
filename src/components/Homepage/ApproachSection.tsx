@@ -189,8 +189,8 @@ export default function ApproachSection() {
             "
           >
             <Image
-              src="/images/rocky-garden-v2.png"
-              alt="A cheerful golden retriever relaxing in a leafy garden"
+              src="/images/rocky-approach-indie.webp"
+              alt="An Indian indie dog trotting through a sunlit Chennai garden"
               fill
               sizes="(max-width: 1023px) 88vw, 38vw"
               className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"

@@ -7,28 +7,12 @@ import {
   ArrowRight,
   ArrowUpRight,
   Heart,
-  House,
   PawPrint,
-  Scissors,
   Sparkles,
 } from "lucide-react";
+import { serviceList } from "@/components/Services/services";
 
 const easeOutExpo = [0.22, 1, 0.36, 1] as const;
-
-const bestInServices = [
-  {
-    label: "Pet Boarding",
-    tagline: "Comfort shaped around familiar routines",
-    href: "/services/pet-boarding",
-    icon: House,
-  },
-  {
-    label: "Pet Grooming",
-    tagline: "Gentle grooming and thoughtful coat care",
-    href: "/services/pet-grooming",
-    icon: Scissors,
-  },
-];
 
 const relyReasons = [
   {
@@ -39,7 +23,7 @@ const relyReasons = [
   {
     title: "A comfort-led approach",
     description:
-      "Boarding and grooming are approached with patience, familiarity and a gentler pace.",
+      "Whether your dog is settling in or trying something new, we start at a pace that suits them.",
   },
   {
     title: "Clear conversations",
@@ -59,7 +43,7 @@ const relyReasons = [
   {
     title: "A local Chennai focus",
     description:
-      "Rocky brings dog boarding and pet grooming together for pet parents across Chennai.",
+      "Plan a visit in Chennai and talk through what your dog needs before booking.",
   },
 ];
 
@@ -103,19 +87,19 @@ export default function ServicesSection() {
           </span>
 
           <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-brand sm:text-4xl lg:text-[46px]">
-            Thoughtful Care for{" "}
-            <span className="font-medium italic text-gold-dark">Every Need.</span>
+            From Cosy Stays{" "}
+            <span className="font-medium italic text-gold-dark">to First Splashes.</span>
           </h2>
 
           <p className="mt-3 max-w-xl text-[14.5px] leading-relaxed text-charcoal/75 sm:text-[15px]">
-            From a comfortable stay to a considered grooming appointment,
-            Rocky&apos;s two core services begin with your dog&apos;s individual needs.
+            A fresh groom, familiar comforts while you travel, everyday training
+            or time in the water. Find the right visit for your dog.
           </p>
         </motion.div>
 
         {/* CONFIRMED SERVICE CARDS */}
-        <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-12 lg:gap-5">
-          {bestInServices.map(({ label, tagline, href, icon: Icon }, idx) => (
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4 lg:gap-5">
+          {serviceList.map(({ label, description, href, icon: Icon }, idx) => (
             <motion.div
               key={href}
               initial={{
@@ -167,7 +151,7 @@ export default function ServicesSection() {
                     {label}
                   </h3>
                   <p className="mt-1 text-[12.5px] text-charcoal/70">
-                    {tagline}
+                    {description}
                   </p>
                 </div>
               </Link>

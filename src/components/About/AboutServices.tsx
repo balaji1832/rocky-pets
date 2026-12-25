@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, House, Scissors } from "lucide-react";
+import { services } from "@/components/Services/services";
 
 const easeOut = [0.22, 1, 0.36, 1] as const;
 
@@ -25,11 +26,11 @@ export default function AboutServices() {
             Our Services
           </div>
           <h2 className="mt-3 font-heading text-[36px] font-bold leading-[1.08] tracking-[-0.04em] text-brand sm:text-[46px] lg:text-[50px]">
-            Boarding or Grooming,{" "}<span className="font-medium italic text-gold-dark">With Comfort at the Centre.</span>
+            Four Ways to Care{" "}<span className="font-medium italic text-gold-dark">for Your Dog.</span>
           </h2>
           <p className="mt-4 max-w-2xl text-[14px] leading-[1.8] text-charcoal/72 sm:text-[15px]">
-            Explore Rocky&apos;s two confirmed services in Chennai, then tell us
-            about your dog so we can begin with the right questions.
+            Whether they need a fresh groom, a place to stay, help with everyday
+            skills or a first dip, every visit starts with getting to know them.
           </p>
         </motion.div>
 
@@ -95,16 +96,16 @@ export default function AboutServices() {
                 <Scissors size={12} strokeWidth={1.8} />
                 Primary Service
               </span>
-              <h3 className="mt-4 font-heading text-3xl font-bold text-brand sm:text-[34px]">Pet Grooming</h3>
+              <h3 className="mt-4 font-heading text-3xl font-bold text-brand sm:text-[34px]">Pet Servicing</h3>
               <p className="mt-3 max-w-xl text-[14px] leading-[1.8] text-charcoal/72 sm:text-[15px]">
                 Discuss your dog&apos;s coat, temperament and grooming needs before
                 choosing the most suitable appointment.
               </p>
               <Link
-                href="/services/pet-grooming"
+                href="/services/pet-servicing"
                 className="mt-5 inline-flex items-center gap-2 text-[13px] font-bold text-brand transition-colors hover:text-gold-dark"
               >
-                Explore Pet Grooming
+                Explore Pet Servicing
                 <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
             </motion.div>
@@ -127,12 +128,25 @@ export default function AboutServices() {
           </motion.article>
         </div>
 
+        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+          {[services.training, services.swimming].map(({ label, description, href, icon: Icon }) => (
+            <motion.article key={href} {...reveal()} className="rounded-[28px] border border-brand/10 bg-white p-7">
+              <Icon size={26} className="text-gold-dark" aria-hidden="true" />
+              <h3 className="mt-4 font-heading text-3xl font-bold text-brand">{label}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-charcoal/75">{description}</p>
+              <Link href={href} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-gold-dark hover:text-brand">
+                Explore {label} <ArrowRight size={15} />
+              </Link>
+            </motion.article>
+          ))}
+        </div>
+
         <motion.div {...reveal(0.12)} className="mt-9">
           <Link
             href="/contact"
             className="group inline-flex items-center gap-3 rounded-full border border-gold/70 px-6 py-3 text-[12px] font-bold text-brand transition-all duration-300 hover:border-brand hover:bg-brand hover:text-white"
           >
-            Ask About Boarding or Grooming
+            Find the Right Visit
             <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
         </motion.div>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { useState } from "react";
+import { contactNumber } from "@/lib/contact";
 
 const questions = [
   {
@@ -22,19 +23,19 @@ const questions = [
       "Use the enquiry form to ask whether a pre-booking visit is available. Please wait for confirmation before travelling.",
   },
   {
-    question: "What details should I share in my grooming or boarding enquiry?",
+    question: "What should I include in my enquiry?",
     answer:
       "Please share your pet's name, breed, age, preferred dates, service needed and any relevant routine, temperament, health or coat-care details.",
   },
   {
     question: "How do I arrange a grooming appointment?",
     answer:
-      "Select Pet Grooming in the enquiry form, add a preferred date and share any useful coat, temperament or sensitivity details.",
+      "Select Pet Servicing in the enquiry form, add a preferred date and tell us about your dog's coat, temperament or sensitivities.",
   },
   {
     question: "How can I contact Rocky about availability?",
     answer:
-      "Use the booking enquiry form on this page. Verified phone, WhatsApp and email details still need to be supplied before launch.",
+      `Call or WhatsApp Rocky at ${contactNumber}. Share the service you need and your preferred dates so the team can check availability.`,
   },
 ];
 

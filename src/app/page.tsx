@@ -6,6 +6,7 @@ import BoardingSection from "@/components/Homepage/BoardingSection";
 import GroomingSection from "@/components/Homepage/GroomingSection";
 import GallerySection from "@/components/Homepage/GallerySection";
 import ContactSection from "@/components/Homepage/ContactSection";
+import TestimonialsSection from "@/components/Homepage/TestimonialsSection";
 
 export default function HomePage() {
   return (
@@ -17,6 +18,7 @@ export default function HomePage() {
       <BoardingSection />
       <GroomingSection />
       <GallerySection />
+      <TestimonialsSection />
       <ContactSection />
     </main>
   );

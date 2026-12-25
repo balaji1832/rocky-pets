@@ -7,6 +7,8 @@ import "./globals.css";
 
 import Header from "@/components/Layout/Header";
 import Footer from "@/components/Layout/Footer";
+import RouteScrollReset from "@/components/Layout/RouteScrollReset";
+import WhatsAppWidget from "@/components/Layout/WhatsAppWidget";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -24,11 +26,11 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: {
-    default: "Rocky | Dog Boarding & Pet Grooming in Chennai",
+    default: "Rocky Pets | Boutique Dog Care in Chennai",
     template: "%s | Rocky Pets",
   },
   description:
-    "Thoughtful dog boarding and pet grooming in Chennai, shaped around your dog's comfort, familiar routines and individual care needs.",
+    "Explore gentle grooming, home-style boarding, everyday dog training and pet swimming at Rocky Pets in Chennai.",
   keywords: [
     "Rocky Pets",
     "Dog Boarding in Chennai",
@@ -41,9 +43,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: "website",
-    title: "Rocky | Dog Boarding & Pet Grooming in Chennai",
+    title: "Rocky Pets | Boutique Dog Care in Chennai",
     description:
-      "Thoughtful dog boarding and pet grooming in Chennai, shaped around your dog's comfort, familiar routines and individual care needs.",
+      "Explore gentle grooming, home-style boarding, everyday dog training and pet swimming at Rocky Pets in Chennai.",
   },
 };
 
@@ -57,11 +59,13 @@ export default function RootLayout({
       <body
         className={`${playfair.variable} ${montserrat.variable} min-h-screen flex flex-col bg-cream font-sans text-charcoal antialiased`}
       >
+        <RouteScrollReset />
         <Header />
 
         {children}
 
         <Footer />
+        <WhatsAppWidget />
       </body>
     </html>
   );

@@ -43,8 +43,8 @@ export default function AboutSection() {
           >
             <div className="relative h-full w-full overflow-hidden rounded-t-[999px] rounded-b-lg">
               <Image
-                src="/images/rocky-care.png"
-                alt="Illustrative image of a resting dog in a warm home setting"
+                src="/images/rocky-about-chennai-care-v2.webp"
+                alt="Illustrative portrait of a South Indian man in a sage kurta comforting a golden retriever in a Chennai courtyard"
                 fill
                 sizes="(max-width: 1023px) 90vw, 40vw"
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -87,10 +87,10 @@ export default function AboutSection() {
             "
           >
             <Image
-              src="/images/rocky-hero-v2.png"
-              alt="Illustrative image of a happy dog enjoying gentle companionship"
+              src="/images/rocky-about-chennai-dogs.webp"
+              alt="Illustrative portrait of an Indian indie dog and a Shih Tzu resting together on a veranda"
               fill
-              sizes="210px"
+              sizes="(min-width: 1024px) 198px, (min-width: 640px) 182px, 150px"
               className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
             />
           </motion.div>

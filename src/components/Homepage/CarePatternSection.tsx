@@ -91,7 +91,7 @@ function ServiceCard({ type }: { type: "boarding" | "grooming" }) {
             : "Gentle baths, patient styling and coat care in a quiet studio."}
         </p>
         <Link
-          href={boarding ? "/services/pet-boarding" : "/services/pet-grooming"}
+          href={boarding ? "/services/pet-boarding" : "/services/pet-servicing"}
           className="mt-6 inline-flex items-center gap-2 text-xs font-black text-[#214f40]"
         >
           Explore service <ArrowRight size={15} />

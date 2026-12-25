@@ -28,22 +28,22 @@ import { useEffect, useState, type MouseEvent } from "react";
 
 const heroSlides = [
   {
-    src: "/images/rocky-hero-v2.png",
-    alt: "Happy dogs relaxing together in a warm home-style setting",
+    src: "/images/rocky-carousel-boarding.webp",
+    alt: "A beagle and an Indian Spitz sharing a bed in a sunlit Chennai-style home",
     badge: "Dog Boarding",
     caption: "Comfort-led stay enquiries",
     icon: House,
   },
   {
-    src: "/images/rocky-grooming-v2.png",
-    alt: "A calm dog after gentle grooming and coat care",
+    src: "/images/rocky-carousel-grooming.webp",
+    alt: "A freshly groomed Yorkshire terrier sitting on a cream towel",
     badge: "Gentle Grooming",
     caption: "Thoughtful coat-care enquiries",
     icon: Scissors,
   },
   {
-    src: "/images/rocky-garden-v2.png",
-    alt: "Dogs enjoying time in a leafy garden",
+    src: "/images/rocky-carousel-garden.webp",
+    alt: "A reddish-brown Vizsla trotting beside a leafy Chennai veranda",
     badge: "Everyday Joy",
     caption: "Space to move and explore",
     icon: Trees,
@@ -63,7 +63,7 @@ const carePillars = [
     description:
       "Discuss coat type, temperament and sensitivities before choosing the right grooming appointment.",
     icon: Scissors,
-    href: "/services/pet-grooming",
+    href: "/services/pet-servicing",
   },
   {
     title: "Attentive Care",

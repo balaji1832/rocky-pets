@@ -1,7 +1,8 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, CalendarDays, House, MapPin, Scissors } from "lucide-react";
+import { ArrowRight, CalendarDays, House, MapPin, MessageCircle, Phone, Scissors } from "lucide-react";
+import { contactNumber, phoneHref, whatsappHref } from "@/lib/contact";
 
 const methods = [
   {
@@ -21,11 +22,11 @@ const methods = [
     icon: House,
   },
   {
-    label: "Pet Grooming",
+    label: "Pet Servicing",
     title: "Plan Their Groom",
     description: "Consider your dog's coat, temperament and preferred appointment date.",
     action: "Explore Grooming",
-    href: "/services/pet-grooming",
+    href: "/services/pet-servicing",
     icon: Scissors,
   },
   {
@@ -58,9 +59,18 @@ export default function ContactMethods() {
             We&apos;re Happy <span className="font-medium italic text-gold-dark">to Hear From You.</span>
           </h2>
           <p className="mt-3 max-w-2xl text-[13px] leading-[1.8] text-charcoal/70 sm:text-[14px]">
-            Use the booking enquiry form to share what you need, explore Rocky&apos;s
-            confirmed services, or review the Chennai location details below.
+            Call or message us about availability, visits and the care your dog needs.
           </p>
+          <div className="mt-5 flex flex-wrap gap-3 text-sm font-semibold">
+            <a href={phoneHref} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-brand px-5 text-white hover:bg-brand-dark">
+              <Phone size={16} aria-hidden="true" />
+              {contactNumber}
+            </a>
+            <a href={whatsappHref} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-brand/20 px-5 text-brand hover:bg-sage-light">
+              <MessageCircle size={16} aria-hidden="true" />
+              Chat on WhatsApp
+            </a>
+          </div>
         </motion.div>
 
         <div className="mt-9 grid border-y border-brand/10 sm:grid-cols-2 lg:grid-cols-4">

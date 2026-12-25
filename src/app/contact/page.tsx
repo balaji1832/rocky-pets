@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { services } from "@/components/Services/services";
 
 import BookingEnquiry from "@/components/Contact/BookingEnquiry";
 import ContactFaq from "@/components/Contact/ContactFaq";
@@ -24,12 +26,21 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ContactPage() {
+async function SelectedBookingEnquiry({ searchParams }: Pick<PageProps<"/contact">, "searchParams">) {
+  const { service } = await searchParams;
+  const selected = Object.entries(services).find(([key]) => key === service)?.[1];
+
+  return <BookingEnquiry selectedService={selected?.label} />;
+}
+
+export default function ContactPage({ searchParams }: PageProps<"/contact">) {
   return (
     <main className="w-full flex-1">
       <ContactHero />
       <ContactMethods />
-      <BookingEnquiry />
+      <Suspense fallback={<BookingEnquiry />}>
+        <SelectedBookingEnquiry searchParams={searchParams} />
+      </Suspense>
       <ContactLocation />
       <ContactFaq />
     </main>

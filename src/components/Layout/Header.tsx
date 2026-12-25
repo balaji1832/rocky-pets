@@ -14,14 +14,15 @@ import {
   ArrowRight,
   ArrowUpRight,
   ChevronDown,
-  House,
   MapPin,
   Menu,
-  Scissors,
+  MessageCircle,
   Sparkles,
   X,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { serviceList } from "@/components/Services/services";
+import { contactNumber, whatsappHref } from "@/lib/contact";
 
 /* =========================================
    NAVIGATION DATA
@@ -32,21 +33,6 @@ const navLinks = [
   { label: "About", href: "/about" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
-];
-
-const services = [
-  {
-    label: "Pet Boarding",
-    description: "Home-style stays shaped around familiar routines",
-    href: "/services/pet-boarding",
-    icon: House,
-  },
-  {
-    label: "Pet Grooming",
-    description: "Gentle grooming and thoughtful coat care",
-    href: "/services/pet-grooming",
-    icon: Scissors,
-  },
 ];
 
 /* =========================================
@@ -356,7 +342,7 @@ export default function Header() {
                     </div>
 
                     <div className="flex flex-col gap-0.5">
-                      {services.map(
+                      {serviceList.map(
                         ({ label, description, href, icon: Icon }) => {
                           const itemActive = isActive(href);
                           return (
@@ -415,7 +401,7 @@ export default function Header() {
                       )}
                     </div>
 
-                    <div className="mt-2 border-t border-brand/[0.08] pt-2">
+                    {/* <div className="mt-2 border-t border-brand/[0.08] pt-2">
                       <Link
                         href="/#services"
                         onClick={closeMenus}
@@ -435,7 +421,7 @@ export default function Header() {
                           "
                         />
                       </Link>
-                    </div>
+                    </div> */}
                   </div>
                 </motion.div>
               )}
@@ -508,6 +494,14 @@ export default function Header() {
             </span>
             Chennai
           </span>
+
+          <a
+            href={whatsappHref}
+            aria-label={`Chat with Rocky on WhatsApp at ${contactNumber}`}
+            className="hidden size-10 shrink-0 place-items-center rounded-full border border-brand/15 text-brand transition-colors hover:bg-sage-light lg:grid"
+          >
+            <MessageCircle size={18} aria-hidden="true" />
+          </a>
 
           {/* PRIMARY BOOK NOW CTA */}
 
@@ -681,7 +675,7 @@ export default function Header() {
                     className="overflow-hidden"
                   >
                     <div className="mx-1 mb-1.5 flex flex-col gap-1 rounded-2xl bg-cream/85 p-2">
-                      {services.map(
+                      {serviceList.map(
                         ({ label, description, href, icon: Icon }) => {
                           const active = isActive(href);
                           return (
@@ -775,6 +769,14 @@ export default function Header() {
               {/* MOBILE FOOTER CTA */}
 
               <div className="mt-2 border-t border-brand/[0.08] px-1 pb-1 pt-3">
+                <a
+                  href={whatsappHref}
+                  onClick={closeMenus}
+                  className="mb-2 flex min-h-11 items-center justify-center gap-2 rounded-full border border-brand/15 text-sm font-semibold text-brand hover:bg-sage-light"
+                >
+                  <MessageCircle size={17} aria-hidden="true" />
+                  Chat on WhatsApp
+                </a>
                 <Link
                   href="/contact"
                   onClick={closeMenus}
